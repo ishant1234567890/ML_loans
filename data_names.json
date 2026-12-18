@@ -1,1 +1,10 @@
-[{"name": "ishant", "type": "adhikari"}]
+[
+    {
+        "name": "ishant",
+        "type": "adhikari"
+    },
+    {
+        "name": "ram",
+        "type": "hari"
+    }
+]
